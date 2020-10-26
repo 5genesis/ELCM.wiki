@@ -195,7 +195,7 @@ Dashboard: {}
 
 ### Conclusions:
 
-- The Publish task can also be used for selecting different equipment: For example, consider that we define two UEs that correspond to two different iPerf agents. By selecting one or the other while defining the experiment in the Portal we can change the address we use without modifying the testcase or creating a new one. Just ensure that the tasks that configure the UEs have a lower `Order` that those that run the testcase actions.
+- The Publish task can also be used for selecting different equipment: For example, consider that we define two UEs that correspond with two different iPerf agents. By selecting one or the other while defining the experiment in the Portal we can change the address we use without modifying the testcase or creating a new one. Just ensure that the tasks that configure the UEs have a lower `Order` than those that run the testcase actions.
 - In this case we control some equipment using a particular interface (REST) and create a custom script (start_iPerf) for controlling the equipment. This script is very simple since it makes use of utilities readily available in a normal Linux or Windows deployment, however, it shows the necessity of creating custom tools for handling the control of heterogeneous equipment.
 - We see again the necessity of converting heterogeneous results to a format compatible with the Analytics module: the agent returns a mildy preprocessed JSON while the iPerf executable output would need to be parsed completely.
 - It is important to use blocking and non-blocking actions when necessary: in this case we use the agent to start one of the iPerf instances (non-blocking), and then use iPerf directly for 4 seconds (blocking):
