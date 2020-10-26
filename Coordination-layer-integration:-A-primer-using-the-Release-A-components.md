@@ -6,11 +6,20 @@ The purpose of this page is to give platform administrators a general idea on ho
 - The Administrator knows the procedure for linking a test case definition in the ELCM with the corresponding entry in the Portal.
 - The Administrator knows how to create experiments in the Portal, run them in the ELCM and review the generated logs.
 
-In general, if the administrator was able to execute the common test cases reported in D6.2, they should be able to follow the instructions in this guide.
+In general, if the Administrator was able to execute the common test cases reported in D6.2, they should be able to follow the instructions in this guide. Here are some details about this guide in no particular order:
 
-
+- It is not necessary to use a production deployment in order to complete these exercises. All the components can be deployed in a single (virtual) machine using Windows or Linux.
+- Since all platforms performed the common test cases in D6.2 with OpenTAP test plans, it is purposefully left out of this guide with the intention of showcasing alternative methods for implementing test cases.
+- The exercises make use of common utilities (ping, iPerf) along with the iPerf remote agent. These are used without the full integration provided by the OpenTAP, so that the Administrator can see the kind of areas where extra integration work needs to be performed by the platforms.
+- This guide does not detail how to perform this extra integration work. More information about this is available in Deliverable D5.3 and will be discussed during the next WP5 meeting.
+- New tasks are available as part of Release B, along with some extra functionality. However, since the procedure for using them and for defining test cases remains unchanged all the experience obtained by following this guide is directly applicable once the new release is available.
 
 # Exercises
+
+## Requirements
+
+- A running deployment of the Portal and ELCM (Release A)
+- A running instance of the iPerf remote agent
 
 ## Basic ping test
 
