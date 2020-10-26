@@ -19,7 +19,10 @@ In general, if the Administrator was able to execute the common test cases repor
 ## Requirements
 
 - A running deployment of the Portal and ELCM (Release A)
-- A running instance of the iPerf remote agent
+  - [https://github.com/5genesis/ELCM](https://github.com/5genesis/ELCM)
+  - [https://github.com/5genesis/Portal](https://github.com/5genesis/Portal)
+- A running instance of the iPerf remote agent: 
+  - [https://github.com/5genesis/Remote_iPerf_agent](https://github.com/5genesis/Remote_iPerf_agent)
 
 ## Basic ping test
 
