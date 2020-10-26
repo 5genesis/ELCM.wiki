@@ -1,4 +1,18 @@
-# Basic ping test
+# Introduction
+
+The purpose of this page is to give platform administrators a general idea on how to define test cases that are specifically tailored for their particular platform: What are the tools that are available by default on the coordination layer and what are the gaps that need to be filled by them. This guide assumes certain familiarity with the components of the Release A. In particular, it is expected that:
+
+- The Administrator has a Release A deployment available, or is able to create a new one.
+- The Administrator knows the procedure for linking a test case definition in the ELCM with the corresponding entry in the Portal.
+- The Administrator knows how to create experiments in the Portal, run them in the ELCM and review the generated logs.
+
+In general, if the administrator was able to execute the common test cases reported in D6.2, they should be able to follow the instructions in this guide.
+
+
+
+# Exercises
+
+## Basic ping test
 
 The following exercise shows how it is possible to perform a simple ping test using only the functionality provided by the ELCM.
 
@@ -48,7 +62,7 @@ Dashboard: {}
 > - The command for Linux may be `bash -c "cat test.txt"`
 > - Similarly to the use of `cat`, we could define an action that executes a custom script. This script could parse the contents of the output and send the values to InfluxDb for further integration.
 
-# A more complex iPerf test
+## A more complex iPerf test
 
 This exercise shows how to use more complex functionality provided by the command line and the ELCM tasks. In this example we make use of the iPerf agent for PC, as well as the iPerf executable directly. For simplicity all the components are installed on the same machine, but the procedure should be similar otherwise.
 
