@@ -114,6 +114,8 @@ port=$1
 curl -X POST -H "Content-Type: application/json" -d '["-s","-p","8888"]' "http://localhost:$port/Iperf"
 ```
 
+> - If you experience issues while starting the iPerf server try changing the format of the parameters to -d '["-s","-p 8888"]'
+
 > - This will create an iPerf instance that listens on port 8888. This port is different than the one used by the agent itself, which is 5555 in our example.
 
 4. Now we add a call to this script. Add the following task below the `Publish`:
