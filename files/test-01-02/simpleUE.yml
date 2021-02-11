@@ -1,0 +1,6 @@
+TestUE:
+    - Order: 0
+      Task: Run.Message
+      Config:
+        Message: "This is a test UE"
+        Severity: INFO

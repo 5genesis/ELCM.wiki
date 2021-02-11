@@ -1,0 +1,3 @@
+SimpleScenario:
+  ue_DL_throughput: 
+    guaranteed: 1500000
