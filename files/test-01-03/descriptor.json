@@ -1,0 +1,21 @@
+{
+  "Application": null, 
+  "Automated": true, 
+  "ExclusiveExecution": false, 
+  "ExperimentType": "Standard", 
+  "Extra": {}, 
+  "NSs": [], 
+  "Parameters": {}, 
+  "Remote": null, 
+  "RemoteDescriptor": null, 
+  "ReservationTime": null, 
+  "Scenario": null, 
+  "Slice": null, 
+  "TestCases": [
+    "Simple Test Case"
+  ], 
+  "UEs": [
+    "SimpleUE"
+  ], 
+  "Version": "210"
+}

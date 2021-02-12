@@ -1,4 +1,4 @@
-TestUE:
+SimpleUE:
     - Order: 0
       Task: Run.Message
       Config:
